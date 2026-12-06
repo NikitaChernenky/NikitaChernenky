@@ -65,7 +65,7 @@
 ## Right now
 
 - Taking on new clients in Regina and across Saskatchewan.
-- Building tools that find local businesses with no website, or a broken one, and show them what a good one looks like.
+- Building booking, ordering and quoting tools for small businesses.
 
 ## How I work
 
