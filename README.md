@@ -26,7 +26,7 @@
     <td width="50%" valign="top">
       <a href="https://nikitachernenky.github.io/northdot-site/"><img src="img/northdot-site.jpg" alt="Northdot studio site with northern lights over a prairie skyline"></a>
       <b>Northdot</b> · studio site<br>
-      <sub>Hand-built, no frameworks. The hero is a live canvas scene: northern lights over the Regina and Saskatoon skylines.</sub>
+      <sub>Hand-built, no frameworks. The hero is a live canvas scene: northern lights over hand-drawn Regina and Saskatoon landmarks, with snow and Christmas lights in season.</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://nikitachernenky.github.io/northdot-site/#local"><img src="img/northdot-map.jpg" alt="Animated map of Saskatchewan with Regina as home base"></a>
@@ -61,6 +61,11 @@
 </table>
 
 <sub>The four concepts are designs for made-up businesses, built to show range. Also live: <a href="https://stakerhq.io">StakerHQ</a>, a product website and web app.</sub>
+
+## Right now
+
+- Taking on new clients in Regina and across Saskatchewan.
+- Building tools that find local businesses with no website, or a broken one, and show them what a good one looks like.
 
 ## How I work
 
